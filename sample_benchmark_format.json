@@ -1,0 +1,102 @@
+[
+  {
+    "algorithm": "aes_256",
+    "operation": "encrypt",
+    "dataset_size": "small",
+    "elapsed_s": 0.125,
+    "cpu_time_s": 0.123,
+    "throughput_mb_s": 80.5,
+    "rss_mb": 45.2,
+    "energy_j": 1.25
+  },
+  {
+    "algorithm": "aes_256",
+    "operation": "decrypt",
+    "dataset_size": "small",
+    "elapsed_s": 0.115,
+    "cpu_time_s": 0.114,
+    "throughput_mb_s": 87.2,
+    "rss_mb": 44.8,
+    "energy_j": 1.15
+  },
+  {
+    "algorithm": "aes_256",
+    "operation": "keygen",
+    "dataset_size": "small",
+    "elapsed_s": 0.001,
+    "cpu_time_s": 0.0009,
+    "throughput_mb_s": 0.0,
+    "rss_mb": 12.5,
+    "energy_j": 0.002
+  },
+  {
+    "algorithm": "rsa_2048",
+    "operation": "encrypt",
+    "dataset_size": "medium",
+    "elapsed_s": 2.5,
+    "cpu_time_s": 2.48,
+    "throughput_mb_s": 10.2,
+    "rss_mb": 128.5,
+    "energy_j": 5.75
+  },
+  {
+    "algorithm": "rsa_2048",
+    "operation": "decrypt",
+    "dataset_size": "medium",
+    "elapsed_s": 3.2,
+    "cpu_time_s": 3.18,
+    "throughput_mb_s": 8.1,
+    "rss_mb": 132.3,
+    "energy_j": 7.25
+  },
+  {
+    "algorithm": "rsa_2048",
+    "operation": "keygen",
+    "dataset_size": "medium",
+    "elapsed_s": 0.45,
+    "cpu_time_s": 0.44,
+    "throughput_mb_s": 0.0,
+    "rss_mb": 85.2,
+    "energy_j": 1.05
+  },
+  {
+    "algorithm": "ecdsa_p256",
+    "operation": "encrypt",
+    "dataset_size": "large",
+    "elapsed_s": 1.8,
+    "cpu_time_s": 1.75,
+    "throughput_mb_s": 25.5,
+    "rss_mb": 92.1,
+    "energy_j": 3.85
+  },
+  {
+    "algorithm": "kyber768",
+    "operation": "encrypt",
+    "dataset_size": "mixed",
+    "elapsed_s": 0.85,
+    "cpu_time_s": 0.83,
+    "throughput_mb_s": 45.2,
+    "rss_mb": 68.5,
+    "energy_j": 2.15
+  },
+  {
+    "algorithm": "dilithium3",
+    "operation": "encrypt",
+    "dataset_size": "big",
+    "elapsed_s": 4.2,
+    "cpu_time_s": 4.15,
+    "throughput_mb_s": 18.5,
+    "rss_mb": 156.8,
+    "energy_j": 9.45
+  },
+  {
+    "algorithm": "sphincs_plus",
+    "operation": "encrypt",
+    "dataset_size": "small",
+    "elapsed_s": 6.5,
+    "cpu_time_s": 6.42,
+    "throughput_mb_s": 5.2,
+    "rss_mb": 245.3,
+    "energy_j": 14.75
+  }
+]
